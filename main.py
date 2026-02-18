@@ -45,7 +45,7 @@ def calcular():
 def limpar():
     global todos_valores
     todos_valores=" "
-    valor_texto.set(" ")
+    valor_texto.set("  ")
 
 applabel=Label(frame_tela, textvariable=valor_texto,width=16,height=2,padx=7, relief=FLAT, anchor='e', justify=RIGHT, font=('Ivy 18 '), bg=c3, fg=c2)
 applabel.place(x=0,y=0)
